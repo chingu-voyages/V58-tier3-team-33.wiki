@@ -1,5 +1,5 @@
 # Voyage Kick-off
-> November 6, 2025 - 12:00 UTC
+> November 6, 2025 - 11:00 UTC
 
 ## Agenda
 
