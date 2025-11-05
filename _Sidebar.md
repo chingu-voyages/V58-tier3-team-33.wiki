@@ -1,5 +1,4 @@
 # Navigation
 
-## Sprints
-- Sprint 1
+## Sprint 1
   - [Voyage Kick-off](Voyage-Kick‐off)
