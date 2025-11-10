@@ -1,6 +1,6 @@
-# Voyage Kick-off
+# Summary
 >
-> November 6, 2025 - 11:00 to 13:15 UTC
+> Conducted on November 6, 2025 - 11:00 to 13:15 UTC
 
 ## Attendees
 
