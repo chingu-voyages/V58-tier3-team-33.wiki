@@ -1,6 +1,6 @@
-# Sprint 2 - Planning Meeting
+# Summary
 >
-> November 10, 2025 - 11:20 to 13:45 UTC
+> Conducted on November 10, 2025 - 11:20 to 13:45 UTC
 
 ## Attendees
 
@@ -30,7 +30,7 @@
 ## Decisions
 
 - On product pick: Delay until tomorrow to get more data about the current candidate's feasibility
-- On MVP features: Work on it today for all product candidates.
+- On MVP features: Work on it today for all product candidates
 - On this sprint's workload: See next steps above
 
 ## Agenda
