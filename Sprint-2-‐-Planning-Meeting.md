@@ -1,6 +1,7 @@
 # Summary
 >
 > Conducted on November 10, 2025 - 11:20 to 13:45 UTC
+>
 > Follow-up conducted on Number 11, 2025 - 11:45 to 14:00 UTC
 
 ## Attendees
