@@ -5,9 +5,8 @@
 
 ## Attendees
 
-[Adewal246](https://github.com/Adewal246), [AskTiba](https://github.com/AskTiba), [Dhemmyhardy](https://github.com/Dhemmyhardy), [snowbytes](https://github.com/snowbytes)
-
-Follow-up: [Adewal246](https://github.com/Adewal246), [asiill](https://github.com/asiill), [Dhemmyhardy](https://github.com/Dhemmyhardy), [rachel-labri-tipton](https://github.com/rachel-labri-tipton), [snowbytes](https://github.com/snowbytes)
+- [Adewal246](https://github.com/Adewal246), [AskTiba](https://github.com/AskTiba), [Dhemmyhardy](https://github.com/Dhemmyhardy), [snowbytes](https://github.com/snowbytes)
+- Follow-up: [Adewal246](https://github.com/Adewal246), [asiill](https://github.com/asiill), [Dhemmyhardy](https://github.com/Dhemmyhardy), [jannahhardy](https://github.com/jannahhardy), [rachel-labri-tipton](https://github.com/rachel-labri-tipton), [snowbytes](https://github.com/snowbytes)
 
 ## Sprint 2's next steps
 
