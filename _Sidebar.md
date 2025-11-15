@@ -1,6 +1,6 @@
 # [Home](.)
 
-## Decisions
+Decisions
 
 - [Coding Standards](./Coding-Standards)
 - [Definition of Ready](./Definition-of-Ready)
@@ -8,12 +8,9 @@
 - [Dev Workflow](./Dev-Workflow)
 - [Tech Stack](./Tech-Stack)
 
-## Meetings
+Meetings
 
-### Sprint 1
-
-- [Kick-off](./Voyage-Kick‐off)
-
-### Sprint 2
-
-- [Sprint Planning](./Sprint-2-‐-Planning-Meeting)
+- Sprint 1
+  - [Kick-off](./Voyage-Kick‐off)
+- Sprint 2
+  - [Sprint Planning](./Sprint-2-‐-Planning-Meeting)
