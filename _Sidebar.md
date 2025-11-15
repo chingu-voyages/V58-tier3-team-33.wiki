@@ -1,6 +1,4 @@
-# Navigation
-
-- [Home](.)
+# [Home](.)
 
 ## Decisions
 
