@@ -14,3 +14,9 @@
   - [Kick-off](./Voyage-Kick‐off)
 - **Sprint 2**
   - [Sprint Planning](./Sprint-2-‐-Planning-Meeting)
+- **Sprint 3**
+  - [Sprint Planning](./Sprint-3-‐-Planning-Meeting)
+- **Sprint 4**
+  - [Sprint Planning](./Sprint-4-‐-Planning-Meeting-Product-Refinement)
+- **Sprint 5**
+  - [Sprint Planning](./Sprint-5-‐-Planning-Meeting)
